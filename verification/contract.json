@@ -1,0 +1,8 @@
+{
+  "scope": "MCU 低功耗模式选择器，根据唤醒延迟预算与活跃 DMA 约束在 Active/Sleep/Stop/Standby 间选择最深安全节能态。",
+  "domain": "唤醒延迟预算（微秒）与 DMA 活跃态组合共 32 组低功耗模式选择。",
+  "mutant": [
+    "    if dma_active && mode > 1 { mode = 1; }",
+    "    if dma_active && mode > 2 { mode = 2; }"
+  ]
+}
