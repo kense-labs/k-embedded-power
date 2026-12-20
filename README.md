@@ -1,6 +1,6 @@
 # k-embedded-power
 
-K1158 · 低功耗模式选择 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1158 · 低功耗模式选择 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 MCU 低功耗模式选择器，根据唤醒延迟预算与活跃 DMA 约束在 Active/Sleep/Stop/Standby 间选择最深安全节能态。
 
@@ -11,7 +11,7 @@ MCU 低功耗模式选择器，根据唤醒延迟预算与活跃 DMA 约束在 A
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import embedded_power;`：
 
 ```sh
-k add kense-labs/k-embedded-power --version "^0.1.0"
+k add kense-labs/k-embedded-power --version "^0.1.1"
 k lock
 k audit
 ```
