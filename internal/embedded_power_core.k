@@ -1,4 +1,4 @@
-namespace core;
+namespace embedded_power_core;
 
 import std;
 

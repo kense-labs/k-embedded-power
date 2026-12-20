@@ -1,7 +1,7 @@
 namespace embedded_power;
 
 import std;
-import .internal.core;
+import .internal.embedded_power_core;
 
 struct PowerChoice {
     ok:   bool = false,
@@ -18,7 +18,7 @@ fn select_mode(wake_budget_us: i64, dma_active: bool) -> PowerChoice {
     if wake_budget_us < 0 {
         return PowerChoice { ok: false, rc: 1, mode: 0 };
     }
-    var mode = core::deepest_by_latency(wake_budget_us);
+    var mode = embedded_power_core::deepest_by_latency(wake_budget_us);
     if dma_active && mode > 1 { mode = 1; }
     return PowerChoice { ok: true, rc: 0, mode: mode };
 }
