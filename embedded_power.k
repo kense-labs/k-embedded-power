@@ -9,12 +9,12 @@ struct PowerChoice {
     mode: i64  = 0,
 }
 
-fn power_diagnostic(rc: i64) -> const u8[:] {
+inline fn power_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "negative wake-latency budget";
 }
 
-fn select_mode(wake_budget_us: i64, dma_active: bool) -> PowerChoice {
+inline fn select_mode(wake_budget_us: i64, dma_active: bool) -> PowerChoice {
     if wake_budget_us < 0 {
         return PowerChoice { ok: false, rc: 1, mode: 0 };
     }
